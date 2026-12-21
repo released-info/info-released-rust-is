@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--timestamp=1794628501-->
+<!--timestamp=1797871132-->
 
 <head>
   <meta charset="UTF-8">
@@ -12,25 +12,25 @@
           crossorigin="anonymous"></script>
   
   <title>
-    Is Rust 1.99 Released?
+    Is Rust 1.101 Released?
   </title>
   <link rel="icon" href="https://released.info/assets/img/technologies/rust/rust.ico" type="image/svg+xml">
-  <meta name="description" content="Is Rust 1.99 Released?">
+  <meta name="description" content="Is Rust 1.101 Released?">
   <meta name="keywords" content="Rust, release, date, when, programming, language, development">
   <meta name="robots" content="index, follow">
 
   <!-- facebook -->
   <meta property="og:url" content="https://is.rust.released.info" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Is Rust 1.99 Released?" />
-  <meta property="og:description" content="Rust 1.99 has been released! #released.info" />
+  <meta property="og:title" content="Is Rust 1.101 Released?" />
+  <meta property="og:description" content="Rust 1.101 will be released in 3 days! #released.info" />
   <meta property="og:image" content="https://released.info/assets/img/technologies/rust/rust-logo.png" />
 
   <!-- twitter -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="ReleasedInfo" />
-  <meta name="twitter:title" content="Is Rust 1.99 Released?" />
-  <meta name="twitter:description" content="Rust 1.99 has been released! #released.info" />
+  <meta name="twitter:title" content="Is Rust 1.101 Released?" />
+  <meta name="twitter:description" content="Rust 1.101 will be released in 3 days! #released.info" />
   <meta name="twitter:image" content="https://released.info/assets/img/technologies/rust/rust-logo.png" />
 
   <meta name="url" content="https://is.rust.released.info" />
@@ -47,7 +47,7 @@
 
 <body>
 
-  <input id="released-days" type="hidden" value="0" />
+  <input id="released-days" type="hidden" value="3" />
 
   <main role="main">
     <a href="https://released.info/index.html" class="go-back"><i class="bi bi-arrow-left"></i></a>
@@ -72,7 +72,7 @@
           </li>
         </ul>
         <h2>
-          Is Rust 1.99 Released?
+          Is Rust 1.101 Released?
         </h2>
         <div class="row">
           <div class="col-lg-8">
@@ -85,12 +85,12 @@
 
             <!-- CHOOSE ONE OF BELOW SECTIONS HERE -->
 
+            
             <span>
-              <div class="white-box" id="time-out">
-                It's Out!
+              <div class="odometer-content" id="counter">
+                <div id="odometer"></div>
               </div>
             </span>
-            
             <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
             
             
@@ -102,12 +102,12 @@
         <div class="row">
           <div class="col-lg-8">
             <h3 id="highlightTextDescription1">
-              Rust 1.99 has been released on <span class="btn-primary">1st October 2026</span>
+              Days until Rust 1.101 is officially released
             </h3>
           </div>
           <div class="col-lg-8">
             <h4 id="highlightTextDescription2">
-              Rust 1.100 is scheduled for <span class="btn-primary">12th November 2026</span>
+              Rust 1.101 is scheduled for <span class="btn-primary">24th December 2026</span>, Rust 1.100 has been released on <span class="btn-primary">12th November 2026</span>
             </h4>
           </div>
         </div>
@@ -123,26 +123,26 @@
     <section class="features-section">
       <div class="container-lg">
         <h2>
-          Meet Rust 1.99
+          Meet Rust 1.101
         </h2>
         <div class="row mb-5">
           <div class="col-md-5">
 
             <ul>
               <li>
-                C-variadic function definitions with the "C" and "C-unwind" ABIs
+                Stabilize #[optimize] attribute for per-function optimization hints
               </li>
             </ul>
 
             <ul>
               <li>
-                std::fs::set_times and set_times_nofollow
+                Allow unary operand types to be inferred later
               </li>
             </ul>
 
             <ul>
               <li>
-                String::from_utf8_lossy_owned
+                Implement Fn traits for safe functions of any ABI
               </li>
             </ul>
 
@@ -150,23 +150,23 @@
           <div class="col-md-5">
             <ul>
               <li>
-                Box::into_non_null, Vec::into_parts and Vec::from_parts
+                Add build.profile and install.profile Cargo configs
               </li>
             </ul>
             <ul>
               <li>
-                VecDeque::retain_back
+                Stabilize profile.trim-paths to sanitize absolute paths in build outputs
               </li>
             </ul>
             <ul>
               <li>
-                Size and alignment of values behind raw pointers
+                Stabilize -Cembed-metadata to reduce .rlib file size
               </li>
             </ul>
           </div>
         </div>
         <div class="text-center">
-          <a target="_blank" href="https://blog.rust-lang.org/2026/10/01/Rust-1.99.0/" class="btn btn-primary btn-lg">Read more</a>
+          <a target="_blank" href="https://releases.rs/docs/1.101.0/" class="btn btn-primary btn-lg">Read more</a>
         </div>
       </div>
       <div class="logo-container">
