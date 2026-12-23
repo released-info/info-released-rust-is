@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pl">
+<!--timestamp=1798048652-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="../theme.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400&display=swap" rel="stylesheet">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1473157258033791"
+          crossorigin="anonymous"></script>
+  
+  <title>
+    Czy wersja Rust 1.101 już się ukazała?
+  </title>
+  <link rel="icon" href="https://released.info/assets/img/technologies/rust/rust.ico" type="image/svg+xml">
+  <meta name="description" content="Czy wersja Rust 1.101 już się ukazała?">
+  <meta name="keywords" content="Rust, release, date, when, programming, language, development">
+  <meta name="robots" content="index, follow">
+
+  
+  <link rel="canonical" href="https://is.rust.released.info/pl/">
+  
+  <link rel="alternate" hreflang="en" href="https://is.rust.released.info/">
+  
+  <link rel="alternate" hreflang="es" href="https://is.rust.released.info/es/">
+  
+  <link rel="alternate" hreflang="pt" href="https://is.rust.released.info/pt/">
+  
+  <link rel="alternate" hreflang="de" href="https://is.rust.released.info/de/">
+  
+  <link rel="alternate" hreflang="fr" href="https://is.rust.released.info/fr/">
+  
+  <link rel="alternate" hreflang="it" href="https://is.rust.released.info/it/">
+  
+  <link rel="alternate" hreflang="pl" href="https://is.rust.released.info/pl/">
+  
+  <link rel="alternate" hreflang="nb" href="https://is.rust.released.info/no/">
+  
+  <link rel="alternate" hreflang="sv" href="https://is.rust.released.info/sv/">
+  
+  <link rel="alternate" hreflang="fi" href="https://is.rust.released.info/fi/">
+  
+  <link rel="alternate" hreflang="ru" href="https://is.rust.released.info/ru/">
+  
+  <link rel="alternate" hreflang="nl" href="https://is.rust.released.info/nl/">
+  
+  <link rel="alternate" hreflang="uk" href="https://is.rust.released.info/uk/">
+  
+  <link rel="alternate" hreflang="tr" href="https://is.rust.released.info/tr/">
+  
+  <link rel="alternate" hreflang="ja" href="https://is.rust.released.info/ja/">
+  
+  <link rel="alternate" hreflang="zh-Hans" href="https://is.rust.released.info/zh/">
+  
+  <link rel="alternate" hreflang="ko" href="https://is.rust.released.info/ko/">
+  
+  <link rel="alternate" hreflang="id" href="https://is.rust.released.info/id/">
+  
+  <link rel="alternate" hreflang="vi" href="https://is.rust.released.info/vi/">
+  
+  <link rel="alternate" hreflang="x-default" href="https://is.rust.released.info/">
+  
+
+  <!-- facebook -->
+  <meta property="og:url" content="https://is.rust.released.info/pl/" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Czy wersja Rust 1.101 już się ukazała?" />
+  <meta property="og:description" content="Dni do wydania wersji Rust 1.101: 1! #released.info" />
+  <meta property="og:image" content="https://released.info/assets/img/technologies/rust/rust-logo.png" />
+
+  <!-- twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="ReleasedInfo" />
+  <meta name="twitter:title" content="Czy wersja Rust 1.101 już się ukazała?" />
+  <meta name="twitter:description" content="Dni do wydania wersji Rust 1.101: 1! #released.info" />
+  <meta name="twitter:image" content="https://released.info/assets/img/technologies/rust/rust-logo.png" />
+
+  <meta name="url" content="https://is.rust.released.info/pl/" />
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WBTV53QWXQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-WBTV53QWXQ');
+  </script>
+</head>
+
+<body>
+
+  <input id="released-days" type="hidden" value="1" />
+
+  <details class="language-menu">
+    <summary aria-label="Język: Polski"><i class="bi bi-globe"></i> <span>Polski</span></summary>
+    <div class="language-menu-items">
+      
+      <a href="/" lang="en" hreflang="en">English</a>
+      
+      <a href="/es/" lang="es" hreflang="es">Español</a>
+      
+      <a href="/pt/" lang="pt" hreflang="pt">Português</a>
+      
+      <a href="/de/" lang="de" hreflang="de">Deutsch</a>
+      
+      <a href="/fr/" lang="fr" hreflang="fr">Français</a>
+      
+      <a href="/it/" lang="it" hreflang="it">Italiano</a>
+      
+      <a href="/pl/" lang="pl" hreflang="pl"
+         aria-current="true">Polski</a>
+      
+      <a href="/no/" lang="nb" hreflang="nb">Norsk</a>
+      
+      <a href="/sv/" lang="sv" hreflang="sv">Svenska</a>
+      
+      <a href="/fi/" lang="fi" hreflang="fi">Suomi</a>
+      
+      <a href="/ru/" lang="ru" hreflang="ru">Русский</a>
+      
+      <a href="/nl/" lang="nl" hreflang="nl">Nederlands</a>
+      
+      <a href="/uk/" lang="uk" hreflang="uk">Українська</a>
+      
+      <a href="/tr/" lang="tr" hreflang="tr">Türkçe</a>
+      
+      <a href="/ja/" lang="ja" hreflang="ja">日本語</a>
+      
+      <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      
+      <a href="/ko/" lang="ko" hreflang="ko">한국어</a>
+      
+      <a href="/id/" lang="id" hreflang="id">Bahasa Indonesia</a>
+      
+      <a href="/vi/" lang="vi" hreflang="vi">Tiếng Việt</a>
+      
+    </div>
+  </details>
+
+  <main role="main">
+    <a href="https://released.info/pl/index.html" class="go-back"><i class="bi bi-arrow-left"></i></a>
+
+    <section class="released-info">
+      <div class="container-lg">
+        <ul class="social-links">
+          <li>
+            <a class="share-linkedin" target="_blank">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </li>
+          <li>
+            <a class="share-facebook" target="_blank">
+              <i class="bi bi-facebook"></i>
+            </a>
+          </li>
+          <li>
+            <a class="share-twitter" target="_blank">
+              <i class="bi bi-twitter"></i>
+            </a>
+          </li>
+        </ul>
+        <h2>
+          Czy wersja Rust 1.101 już się ukazała?
+        </h2>
+        <div class="row">
+          <div class="col-lg-8">
+
+            <div id="logo">
+              <span role="img" aria-label="Logo: Rust"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/rust/rust-logo.png&#39;);">
+              </span>
+            </div>
+
+            <!-- CHOOSE ONE OF BELOW SECTIONS HERE -->
+
+            
+            <span>
+              <div class="odometer-content" id="counter">
+                <div id="odometer"></div>
+              </div>
+            </span>
+            <!-- A counter that reached zero falls back to "Not Yet" instead of an empty box until the state is updated -->
+            
+            
+
+            <!-- END -->
+
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <h3 id="highlightTextDescription1">
+              Dni do oficjalnego wydania wersji Rust 1.101
+            </h3>
+          </div>
+          <div class="col-lg-8">
+            <h4 id="highlightTextDescription2">
+              Wydanie wersji Rust 1.101 jest zaplanowane na <span class="btn-primary">24 grudnia 2026</span>. Wersja Rust 1.100 ukazała się <span class="btn-primary">12 listopada 2026</span>
+            </h4>
+          </div>
+        </div>
+        <div class="text-center">
+          <a class="share-twitter" target="_blank">
+            <i class="bi bi-twitter"></i>
+            Udostępnij na Twitterze
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="container-lg">
+        <h2>
+          Poznaj wersję Rust 1.101
+        </h2>
+        <div class="row mb-5">
+          <div class="col-md-5">
+
+            <ul>
+              <li>
+                Stabilizacja atrybutu #[optimize] ze wskazówkami optymalizacji dla funkcji
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                Typy operandów jednoargumentowych mogą być wywnioskowane później
+              </li>
+            </ul>
+
+            <ul>
+              <li>
+                Implementacja cech Fn dla bezpiecznych funkcji o dowolnym ABI
+              </li>
+            </ul>
+
+          </div>
+          <div class="col-md-5">
+            <ul>
+              <li>
+                Nowe opcje konfiguracji Cargo: build.profile i install.profile
+              </li>
+            </ul>
+            <ul>
+              <li>
+                Stabilizacja profile.trim-paths, które usuwa ścieżki bezwzględne z wyników kompilacji
+              </li>
+            </ul>
+            <ul>
+              <li>
+                Stabilizacja -Cembed-metadata, która zmniejsza pliki .rlib
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="text-center">
+          <a target="_blank" href="https://releases.rs/docs/1.101.0/" class="btn btn-primary btn-lg">Czytaj dalej</a>
+        </div>
+      </div>
+      <div class="logo-container">
+        <span role="img" aria-label="Logo: Rust"
+          style="background-image: url(&#39;https://released.info/assets/img/technologies/rust/rust-logo2.png&#39;);">
+        </span>
+      </div>
+    </section>
+
+    <section class="posts-section">
+      <div class="container-lg">
+        <h2>
+          Rust: przeczytaj wszystko na ten temat
+        </h2>
+        <div class="row">
+
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Książka: Programming Rust: Fast, Safe Systems Development"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/rust/book-Programming-Rust-Fast-Safe-Systems-Development.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Jim-Blandy-ebook/dp/B077NSY211?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=f34c882f2b7dc63f6d52791b3fa211fc&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Programming Rust: Fast, Safe Systems Development
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Książka: Hands-On Microservices with Rust"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/rust/book-Hands-On-Microservices-with-Rust.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Denis-Kolodin-ebook/dp/B07GVNZL4G?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=7949822311.6232f2525e8c123df27ae&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Hands-On Microservices with Rust
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Książka: The Rust Programming Language"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/rust/book-The-Rust-Programming-Language.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Steve-Klabnik-ebook/dp/B07SRQ97RD?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=971b6bc58d4979e13e80ca942a20ea77&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    The Rust Programming Language
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Książka: The Complete Rust Programming Reference Guide"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/rust/book-The-Complete-Rust-Programming-Reference-Guide.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Rahul-Sharma-ebook/dp/B07SCHZP7T?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=1c2bccaecdc9de3ed72abf8041df20ca&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    The Complete Rust Programming Reference Guide
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Książka: Programming WebAssembly with Rust"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/rust/book-Programming-WebAssembly-with-Rust.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Kevin-Hoffman-ebook/dp/B07RHB2MND?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=79e521cdcf61c7d94a64c7611514383e&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Programming WebAssembly with Rust
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+            <!-- repeat below container for each image: -->
+            <div class="col-md-4">
+              <!-- <span role="img" aria-label="_IMAGE_ALT_" style="background-image: url('_ITERATOR_IMAGE_SRC_');">-->
+              <span role="img" aria-label="Książka: Creative Projects for Rust Programmers"
+                style="background-image: url(&#39;https://released.info/assets/img/technologies/rust/book-Creative-Projects-for-Rust-Programmers.jpg&#39;);">
+                <a target="_blank" href="https://www.amazon.de/-/en/Carlo-Milanesi-ebook/dp/B085P1MCXJ?&amp;_encoding=UTF8&amp;tag=released-info-21&amp;linkCode=ur2&amp;linkId=d8c5db7bcea0907aa421185eebce8164&amp;camp=1638&amp;creative=6742">
+                  <span>
+                    Creative Projects for Rust Programmers
+                  </span>
+                </a>
+              </span>
+            </div>
+            <!-- repeat end -->
+          
+
+        </div>
+
+        <div class="newsletter">
+          <div class="mail">
+    <h2>Newsletter</h2>
+    <!-- Begin Mailchimp Signup Form -->
+    <div id="mc_embed_signup">
+      <form
+        action="https://released.us6.list-manage.com/subscribe/post?u=0428faa28beab3ea9ff42ad78&amp;id=9cb5e584d5"
+        method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate"
+        target="_blank" novalidate>
+        <div id="mc_embed_signup_scroll">
+          <label for="mce-EMAIL">Nie przegap informacji o nowych wersjach, zapisz się do newslettera (bez spamu, obiecujemy)</label>
+          <div id="input-container">
+            <input type="email" value="" name="EMAIL" class="email form-control" id="mce-EMAIL"
+              placeholder="Twój adres e-mail" required>
+            <input type="submit" value="Zapisz się" name="subscribe" id="mc-embedded-subscribe" disabled
+              class="button btn btn-warning">
+          </div>
+          <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+          <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text"
+              name="b_0428faa28beab3ea9ff42ad78_9cb5e584d5" tabindex="-1" value=""></div>
+        </div>
+      </form>
+    </div>
+    <!--End mc_embed_signup-->
+  </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="about-section" data-read-more="Czytaj dalej">
+      <div class="container-lg">
+        <div>
+    <h1>Wersja</h1>
+    Aby sprawdzić, z której wersji Rusta korzystasz, uruchom polecenie <pre>rustc --version</pre> w terminalu.
+    <h1>O Ruście</h1>
+    Rust to bardzo szczególny język programowania: jest wieloparadygmatowy, ale ze szczególnym naciskiem na programowanie
+    obiektowe. Ma obecnie stabilne wydanie, które omówimy w dalszej części artykułu, i jest rozwijany przez Rust Project, nad którym od 2021 roku pieczę sprawuje niezależna Rust Foundation.
+    Rust ma składnię bardzo podobną do C++, ale, jak wspomnieliśmy, jest wieloparadygmatowy i umożliwia programowanie
+    funkcyjne, proceduralne i oczywiście obiektowe (OOP), co zawsze jest świetną, elastyczną opcją dla każdego
+    współczesnego programisty.
+    Mówi się, że jest to język nastawiony na praktyczność, ale także na współbieżność procesów.<br />
+    <div id="hidden-about">
+        <br />
+        Rust ma mnóstwo zastosowań wszędzie tam, gdzie liczą się zarówno wydajność, jak i bezpieczeństwo pamięci: używa się go w systemach operacyjnych (jest częścią jądra Linux i systemu Windows), w przeglądarkach takich jak Firefox, w narzędziach wiersza poleceń, WebAssembly, oprogramowaniu układowym systemów wbudowanych i infrastrukturze blockchain. Jego model własności (ownership) wykrywa błędy pamięci i wyścigi danych już podczas kompilacji, dlatego tak wiele projektów, które dawniej wybierały C lub C++, dziś w pierwszej kolejności rozważa Rusta.<br />
+        <br />
+        Język ten ma wiele szczególnych funkcji i cech, dla których warto mu się przyjrzeć. Po pierwsze, Rust ma bardzo przydatne cechy programowania niskopoziomowego, dzięki którym programista może w większym stopniu zaangażować się w zarządzanie pamięcią. Rust jest rozwijany otwarcie przez Rust Project, a każdy może nawet proponować i tworzyć nowe funkcje w ramach procesu RFC, co czyni go prawdziwym projektem społecznościowym.<br />
+        <h3>Wydania</h3>
+        Prace nad Rustem rozpoczęły się w 2006 roku, od 2009 roku projekt sponsorowała Mozilla, a Rust 1.0 ukazał się w maju 2015 roku. Aktualne stabilne wydanie to Rust 1.99.0 z 1 października 2026, Rust 1.100.0 jest zaplanowany na 12 listopada 2026, a nowa stabilna wersja ukazuje się co sześć tygodni.
+        Jak wspomnieliśmy, Rust ma niezwykle aktywną społeczność, która zgłasza propozycje,
+        pisze kod i angażuje się w ulepszanie języka,
+        a zespół Rusta stale dba o stabilność wydań. Dzięki temu nauka tego języka jest dość atrakcyjna,
+        zwłaszcza jeśli znasz już C++, z którym Rust ma wiele wspólnego pod względem składni.
+    </div>
+</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- paths should be set to assets in main domain folder -->
+  <footer class="footer-dark">
+    <div class="container-lg">
+    <ul class="social-links">
+      <li>
+        <a href="https://www.facebook.com/Releasedinfo-102741385375480/" rel="nofollow noopener">
+          <i class="bi bi-facebook"></i>
+        </a>
+      </li>
+      <li>
+        <a href="https://twitter.com/ReleasedInfo" rel="nofollow noopener">
+          <i class="bi bi-twitter"></i>
+        </a>
+      </li>
+    </ul>
+    <ul>
+      <li class="highlight">
+        <a href="https://released.info/pl/index.html">
+          <i class="bi bi-clock"></i> released.info
+        </a>
+      </li>
+      <li>
+        <a href="https://blog.released.info/pl/">Blog</a>
+      </li>
+      <li>
+        <a href="https://released.info/pl/terms.html">Warunki korzystania</a>
+      </li>
+      <li>
+        <a href="https://released.info/pl/mission.html">Misja</a>
+      </li>
+      <li>
+        <a href="https://released.info/pl/privacy.html">Polityka prywatności</a>
+      </li>
+      <li>
+        <a href="https://released.info/pl/faq.html">Najczęstsze pytania</a>
+      </li>
+      <li>
+        <a href="https://released.info/pl/contact.html">Kontakt</a>
+      </li>
+    </ul>
+  </div>
+  </footer>
+
+  <!-- paths should be set to assets in main domain folder -->
+  <script src="https://released.info/assets/js/vendor/jquery-3.6.0.min.js"></script>
+  <script src="https://released.info/assets/js/vendor/jquery.confetti.js"></script>
+  <script src="https://released.info/assets/js/vendor/odometer.min.js"></script>
+  <script src="https://released.info/assets/js/shared.js"></script>
+  <script src="https://released.info/assets/js/technology.js"></script>
+</body>
+
+</html>
